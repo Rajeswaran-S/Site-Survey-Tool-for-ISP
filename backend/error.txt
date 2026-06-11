@@ -1,0 +1,69 @@
+[WARNING] Unable to find the root directory. Create a .mvn directory in the root directory or add the root="true" attribute on the root project's model to identify it.
+[INFO] Scanning for projects...
+[INFO] Loaded 22396 auto-discovered prefixes for remote repository central (prefixes-central-712eba337df3388713842a42e637118344ff358b.txt)
+[INFO] Loaded 22396 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[WARNING] 
+[WARNING] 1 problem was encountered while building the effective model for 'com.example:login-system:jar:0.0.1-SNAPSHOT' (use -e to see details)
+[WARNING] 
+[WARNING] Total model problems reported: 1
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ----------------------< com.example:login-system >----------------------
+[INFO] Building login-system 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 74 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots-c1d4c55f9308e5ac18a4069bed41dca64d85c515.txt)
+[WARNING] 1 problem was encountered while building the effective model for 'org.springframework.data:spring-data-jpa:jar:3.2.2' during dependency collection step for project (use -X to see details)
+[WARNING] 1 problem was encountered while building the effective model for 'org.springframework.data:spring-data-commons:jar:3.2.2' during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ login-system ---
+[INFO] Deleting C:\Users\acer\Desktop\jwt token code\login-system\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ login-system ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ login-system ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 41 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/acer/Desktop/jwt token code/login-system/backend/src/main/java/com/example/loginsystem/service/ReportService.java:[30,90] cannot find symbol
+  symbol:   method getName()
+  location: class com.example.loginsystem.model.ChecklistTemplate
+[ERROR] /C:/Users/acer/Desktop/jwt token code/login-system/backend/src/main/java/com/example/loginsystem/service/ReportService.java:[45,25] cannot find symbol
+  symbol:   method getSubmissionDate()
+  location: variable response of type com.example.loginsystem.model.ChecklistResponse
+[ERROR] /C:/Users/acer/Desktop/jwt token code/login-system/backend/src/main/java/com/example/loginsystem/service/ReportService.java:[47,63] cannot find symbol
+  symbol:   method getSubmissionDate()
+  location: variable response of type com.example.loginsystem.model.ChecklistResponse
+[INFO] 3 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.466 s
+[INFO] Finished at: 2026-03-24T20:25:31+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project login-system: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/acer/Desktop/jwt token code/login-system/backend/src/main/java/com/example/loginsystem/service/ReportService.java:[30,90] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: class com.example.loginsystem.model.ChecklistTemplate
+[ERROR] /C:/Users/acer/Desktop/jwt token code/login-system/backend/src/main/java/com/example/loginsystem/service/ReportService.java:[45,25] cannot find symbol
+[ERROR]   symbol:   method getSubmissionDate()
+[ERROR]   location: variable response of type com.example.loginsystem.model.ChecklistResponse
+[ERROR] /C:/Users/acer/Desktop/jwt token code/login-system/backend/src/main/java/com/example/loginsystem/service/ReportService.java:[47,63] cannot find symbol
+[ERROR]   symbol:   method getSubmissionDate()
+[ERROR]   location: variable response of type com.example.loginsystem.model.ChecklistResponse
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the '-e' switch
+[ERROR] Re-run Maven using the '-X' switch to enable verbose output
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/CompilationFailureException

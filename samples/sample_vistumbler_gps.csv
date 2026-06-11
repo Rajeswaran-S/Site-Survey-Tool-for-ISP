@@ -1,0 +1,4 @@
+SSID,BSSID,Signal,Channel,Latitude,Longitude
+"Office_Guest","00:11:22:33:44:55","-45","6","40.7128","-74.0060"
+"Office_Secure","00:11:22:33:44:56","-62","11","40.7129","-74.0061"
+"Nearby_Cafe","AA:BB:CC:DD:EE:FF","-85","1","40.7130","-74.0062"

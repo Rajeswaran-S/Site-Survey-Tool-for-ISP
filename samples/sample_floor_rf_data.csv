@@ -1,0 +1,4 @@
+SSID,BSSID,Signal,Channel,X,Y
+"Conference_Room_AP","12:34:56:78:90:AB","-42","6","0.25","0.35"
+"Reception_WiFi","12:34:56:78:90:AC","-55","11","0.80","0.15"
+"Breakroom_AP","12:34:56:78:90:AD","-78","1","0.50","0.75"
