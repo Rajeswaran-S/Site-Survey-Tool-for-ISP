@@ -1,59 +1,245 @@
-# Login & Signup System - Run Instructions
+# Site Survey Tool for Telecom / Internet Service Providers
 
-## Prerequisites
-- **Java** (JDK 17 or higher)
-- **Maven** (Apache Maven)
-- **Node.js** (LTS version)
-- **MySQL Server**
+A web-based Site Survey Tool developed to help Internet Service Providers (ISPs) efficiently collect, manage, and analyze site survey data before deploying network infrastructure.
 
-## Step 1: Database Setup
-1. Ensure your MySQL server is running.
-2. Log in to your MySQL server:
-   ```bash
-   mysql -u root -p
-   ```
-3. Create the database:
-   ```sql
-   CREATE DATABASE login_system_db;
-   ```
-4. Update Credentials (Optional): If your MySQL username is not `root` or password is not `password`, update `backend/src/main/resources/application.properties`.
+The application enables engineers to manage properties, buildings, floor plans, survey checklists, and generate reports for planning internet installations in residential, commercial, and campus environments.
 
-## Step 2: Backend Setup (Spring Boot)
-1. Open a terminal and navigate to the `backend` folder:
-   ```bash
-   cd login-system/backend
-   ```
-2. Run the application using Maven:
-   ```bash
-   mvn spring-boot:run
-   ```
-   *Note: If `mvn` is not recognized, please install Maven or use your IDE (VS Code/IntelliJ) to run the `LoginSystemApplication.java` file.*
+---
 
-   The backend will start on **http://localhost:8080**.
+## 📌 Project Overview
 
-## Step 3: Frontend Setup (React)
-1. Open a new terminal and navigate to the `frontend` folder:
-   ```bash
-   cd login-system/frontend
-   ```
-2. Install dependencies (if you haven't already):
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-   The frontend will start on **http://localhost:5173**.
+Before deploying networking equipment such as routers, switches, Wi-Fi access points, or antennas, ISPs need to perform a detailed site survey.
 
-## Step 4: Verify the Application
-1. Open your browser and go to `http://localhost:5173`.
-2. Click on "Sign Up" to create a new account.
-3. Fill in the details and register.
-4. Login with the new credentials.
-5. You should be redirected to the dashboard.
+This application helps engineers to:
 
-## troubleshooting
-- **Backend Error**: If you see "Port 8080 already in use", check for other running Java processes.
-- **Database Error**: Ensure MySQL is running and the credentials in `application.properties` match your setup.
-- **Frontend Error**: Ensure Node.js is installed correctly.
+- Manage survey locations
+- Upload floor plans
+- Record survey information
+- Organize buildings and floors
+- Maintain survey checklists
+- Generate reports
+- Store survey data securely
+
+---
+
+## 🚀 Features
+
+### Authentication
+- User Login
+- JWT Authentication
+- Role-based Access
+
+### Property Management
+- Add Property
+- Manage Buildings
+- Manage Floors
+- Manage Spaces
+
+### Floor Plan Management
+- Upload Floor Plans (Image/PDF)
+- View Floor Plans
+
+### Survey Management
+- Create Survey
+- Update Survey
+- Survey Checklist
+- Save Survey Responses
+
+### Reports
+- Generate Survey Reports
+- View Survey Summary
+
+### User Management
+- Admin Dashboard
+- User Roles
+- Organization Management
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Tailwind CSS
+- React Router
+- Axios
+
+### Backend
+- Spring Boot
+- Spring Security
+- JWT Authentication
+- REST APIs
+
+### Database
+- MySQL
+
+### Build Tools
+- Maven
+- npm
+
+---
+
+## 📂 Project Structure
+
+```
+SiteSurveyTool
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── application.properties
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/Rajeswaran-S/Site-Survey-Tool-for-ISP.git
+```
+
+---
+
+### 2. Backend Setup
+
+Navigate to backend folder
+
+```bash
+cd backend
+```
+
+Configure MySQL database in
+
+```
+application.properties
+```
+
+Example
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/site_survey
+spring.datasource.username=root
+spring.datasource.password=your_password
+
+spring.jpa.hibernate.ddl-auto=update
+```
+
+Run the Spring Boot application
+
+```bash
+mvn spring-boot:run
+```
+
+Backend runs on
+
+```
+http://localhost:8080
+```
+
+---
+
+### 3. Frontend Setup
+
+Navigate to frontend
+
+```bash
+cd frontend
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run project
+
+```bash
+npm start
+```
+
+Frontend runs on
+
+```
+http://localhost:3000
+```
+
+---
+
+## 🗄️ Database
+
+Database used:
+
+- MySQL
+
+Main entities include:
+
+- Users
+- Organizations
+- Properties
+- Buildings
+- Floors
+- Spaces
+- Surveys
+- Checklists
+- Survey Responses
+
+---
+
+## 🔐 Authentication
+
+The project uses:
+
+- JWT Access Token
+- Spring Security
+- Role-Based Authorization
+
+---
+
+## 📡 REST APIs
+
+Some major APIs include:
+
+- User Authentication
+- Property Management
+- Building Management
+- Floor Management
+- Survey Management
+- Checklist Management
+- Report Generation
+
+---
+
+## 📊 Future Enhancements
+
+- GIS Integration
+- RF Signal Visualization
+- Offline Survey Support
+- Mobile Application
+- Cloud File Storage
+- Real-time Dashboard
+- Email Notifications
+
+---
+## 👨‍💻 Developed By
+
+**Rajeswaran S**
+
+Bachelor of Technology (Artificial Intelligence and Data Science)
+
+Project: Site Survey Tool for Telecom / Internet Service Providers
+
+---
+
+## 📄 License
+
+This project is developed for educational and academic purposes.
